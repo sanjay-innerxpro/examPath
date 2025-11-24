@@ -1,0 +1,76 @@
+<ion-content>
+
+  <!-- Header -->
+  <div class="job-header">
+    <img src="../../../assets/icon/back.png" alt="" (click)="back()">
+    <h2>{{jobDetails?.titile}}</h2>
+    <div></div>
+  </div>
+
+  <!-- Job Information Card -->
+  <div class="detail-card">
+  <div class="detail-row">
+      <!-- <ion-icon name="school-outline"></ion-icon> -->
+      <div>
+        <label>Post</label>
+        <span>{{jobDetails?.post}}</span>
+      </div>
+    </div>
+    <div class="detail-row">
+      <!-- <ion-icon name="school-outline"></ion-icon> -->
+      <div>
+        <label>Qualification</label>
+        <span>{{jobDetails?.qualification}}</span>
+      </div>
+    </div>
+
+    <div class="detail-row">
+      <!-- <ion-icon name="person-outline"></ion-icon> -->
+      <div>
+        <label>Age Limit</label>
+        <span>{{jobDetails?.ageBand}}</span>
+      </div>
+    </div>
+
+    <div class="detail-row">
+      <!-- <ion-icon name="cash-outline"></ion-icon> -->
+      <div>
+        <label>Application Fee</label>
+        <span>Gen/OBC: ₹100 • SC/ST: ₹0</span>
+      </div>
+    </div>
+
+    <div class="detail-row">
+      <!-- <ion-icon name="calendar-outline"></ion-icon> -->
+      <div>
+        <label>Last Date</label>
+        <span>{{jobDetails?.lastDate}}</span>
+      </div>
+    </div>
+
+    <div class="detail-row">
+      <!-- <ion-icon name="document-text-outline"></ion-icon> -->
+      <div>
+        <label>Notification PDF</label>
+        <a class="pdf-link">Download</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Description Section -->
+  <div class="desc-card">
+    <h3>Job Description</h3>
+    <p>
+      SSC CHSL exam is conducted for recruitment of Lower Division Clerk, Data Entry 
+      Operator and Postal Assistant in various government departments. Eligible candidates 
+      can apply online through SSC official website.
+    </p>
+  </div>
+
+  <!-- Apply Button -->
+  <div class="apply-section">
+    <button class="apply-btn" (click)="apply('link')">Apply Online</button>
+  </div>
+
+</ion-content>

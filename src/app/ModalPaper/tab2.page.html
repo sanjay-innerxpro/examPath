@@ -1,0 +1,29 @@
+<ion-content>
+  <div class="header_container">
+    <ion-text>Modal Paper List</ion-text>
+    <input type="text" class="searchbox" [(ngModel)]="query" placeholder="Search here..." />
+  </div>
+
+  <ion-accordion-group>
+    <ion-accordion [value]="item.name" class="mp-transparent-card" *ngFor="let item of modalPaperList | searchPipe: query : ['name']">
+      <ion-item slot="header">
+        <ion-label>{{item.name}}</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">
+        <div *ngFor="let subject of item.subject;let last = last">
+          <div class="mp-item">
+            <div class="mp-text">
+              <h4>{{subject.subjectName}}</h4>
+              <p>View • PDF</p>
+            </div>
+            <ion-icon name="chevron-forward-outline" class="arrow"></ion-icon>
+          </div>
+          <div class="divider" *ngIf="!last"></div>
+        </div>
+      </div>
+    </ion-accordion>
+  </ion-accordion-group>
+</ion-content>
+<div class="background_container">
+  <img src="../../assets/background_img/background3.jpg" alt="" />
+</div>

@@ -1,0 +1,32 @@
+.card-row {
+  gap: 14px;               /* spacing between cards */
+}
+
+.custom-card {
+  background: linear-gradient(135deg, #3BB2F6, #0052D4);
+  color: #fff;
+  border-radius: 22px;     /* rounded corners */
+  padding: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.18);
+  transition: transform 0.2s ease-in-out;
+}
+
+.custom-card:hover {
+  transform: translateY(-6px);
+}
+.main_header_container{
+   margin-top: 6vh;
+      display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px;
+    div{
+      img{
+        height: 42px;
+      }
+      span{
+        font-weight: 700;
+    font-size: 1.6rem;
+      }
+    }
+}

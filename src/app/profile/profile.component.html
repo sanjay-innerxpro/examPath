@@ -1,0 +1,42 @@
+<ion-content class="ion-padding page-bg">
+            <div class="main_header_container">
+    <div>
+      <img src="../../../assets/icon/back.png" alt="" (click)="back()">
+    </div>
+    <div>
+
+    </div>
+    <div></div>
+  </div>
+<!-- Header Card -->
+<div class="welcome-card">
+<img class="avatar" src="../../assets/icon/boy.png" />
+
+
+<div class="text-area">
+<p class="welcome">Welcome back,</p>
+<h2 class="name">Tony Rioo</h2>
+</div>
+
+
+<i class="pi pi-pen-to-square edit"></i>
+<img class="side-illustration" src="../../assets/icon/reading-removebg-preview.png" />
+</div>
+
+
+<!-- Menu Items -->
+<div class="menu-list">
+
+
+<div class="menu-item" *ngFor="let item of menu">
+<div class="icon-circle" [style.background]="item.color">
+<i [class]="'pi '+item.icon"></i>
+</div>
+<p class="label">{{ item.label }}</p>
+</div>
+
+
+</div>
+
+
+</ion-content>

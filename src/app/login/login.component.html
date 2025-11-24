@@ -1,0 +1,68 @@
+
+
+    <ion-content fullscreen class="signup-page">
+        <div class="main_header_container">
+    <div>
+      <img src="../../../assets/icon/back.png" alt="" (click)="back()">
+    </div>
+    <div>
+
+    </div>
+    <div></div>
+  </div>
+      <!-- <div class="bg-top">
+        <img src="/mnt/data/2895f81a-e191-4f91-8845-feebc0c70379.png" alt="decor" />
+      </div> -->
+
+      <div class="card-wrap">
+        <h1 class="title">Welcome back! </h1>
+        <p class="slogan"> Log in to continue learning and stay updated.</p>
+
+        <form (ngSubmit)="signUp()" class="form">
+          <!-- <ion-item class="rounded-item">
+            <i class="pi pi-user"></i>
+            <ion-input placeholder="Enter name (नाम)" [(ngModel)]="model.name" name="name"></ion-input>
+          </ion-item> -->
+
+          <ion-item class="rounded-item">
+            <i class="pi pi-envelope"></i>
+            <ion-input type="email" placeholder="Enter email (ईमेल)" [(ngModel)]="model.email" name="email"></ion-input>
+          </ion-item>
+
+          <ion-item class="rounded-item">
+             <i class="pi pi-lock"></i>
+            <ion-input [type]="showPassword ? 'text' : 'password'" placeholder="Enter password (पासवर्ड)" [(ngModel)]="model.password" name="password"></ion-input>
+            <ion-button fill="clear" slot="end" (click)="togglePassword()" type="button">
+              <i [class]="showPassword ? 'pi pi-eye-slash' : 'pi pi-eye'"></i>
+            </ion-button>
+          </ion-item>
+
+          <!-- <ion-item lines="none" class="remember-row">
+            <ion-checkbox slot="start" [(ngModel)]="model.remember" name="remember"></ion-checkbox>
+            <ion-label>Remember me</ion-label>
+           
+          </ion-item> -->
+           <ion-label color="primary" style="text-align: right;">Forgot Password?</ion-label>
+
+          <ion-button expand="block" class="signup-btn" type="submit">Login</ion-button>
+        </form>
+
+        <div class="or">Or</div>
+
+        <div class="socials">
+          <ion-button expand="block" fill="outline" class="social google">
+            <!-- <i class="pi pi-google"></i> -->
+            <img class="social-icon" src="../../assets/icon/google.png" alt="g" height="34px" />
+            Google
+          </ion-button>
+
+          <ion-button expand="block" fill="outline" class="social facebook">
+             <img class="social-icon" src="../../assets/icon/communication.png" alt="f" height="34px" />
+            Facebook
+          </ion-button>
+        </div>
+
+        <div class="login-link">Don't have an account? <a [routerLink]="['/register']" routerLinkActive="router-link-active" >Register</a></div>
+      </div>
+
+    </ion-content>

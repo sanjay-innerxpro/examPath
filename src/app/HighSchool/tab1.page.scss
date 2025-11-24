@@ -1,0 +1,144 @@
+.header_icon_container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+img {
+  height: 30px;
+}
+.greeting-container {
+  font-size: 2.4rem;
+  font-weight: 400;
+  margin-top: 5px;
+  h1 {
+    font-size: 2.1rem;
+    font-weight: 400;
+    font-family: system-ui;
+    font-size: 2.1rem;
+    font-weight: 500;
+    font-family: system-ui;
+    background: -webkit-linear-gradient(135deg, #3bb2f6, #0052d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+.background_container {
+  height: 100vh;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  bottom: 0px;
+  opacity: 0.5;
+  img {
+    height: 100vh;
+    width: 100%;
+  }
+}
+ion-content {
+  --background: transparent;
+  z-index: 999;
+}
+
+.blue-card {
+  background: linear-gradient(135deg, #3bb2f6, #0052d4);
+  color: #fff;
+  border-radius: 22px; /* Rounded corners */
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  transition: transform 0.2s ease;
+}
+
+.blue-card:hover {
+  transform: translateY(-5px);
+  border: 1px solid red;
+}
+ion-text{
+      font-size: 1.2rem;
+    margin-left: 4%;
+}
+.transparent-card {
+  --background: rgba(255,255,255,0.08); /* translucent */
+  backdrop-filter: blur(6px);           /* glass effect (supported browsers) */
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(2,12,27,0.28);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Scrollable area inside card */
+.subject-list {
+  max-height: 240px;       /* adjust height as needed */
+  overflow-y: auto;
+  padding-right: 6px;      /* avoids item text under scrollbar */
+}
+
+/* Style individual items for better contrast on translucent bg */
+ion-item {
+  --background: transparent; /* keep item background clear */
+  border-radius: 10px;
+  margin: 6px 0;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+/* Hover / active */
+ion-item:active,
+ion-item:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+/* Optional: custom scrollbar for webkit browsers */
+.subject-list::-webkit-scrollbar {
+  width: 8px;
+}
+.subject-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+.subject-list::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.12);
+  border-radius: 8px;
+}
+
+/* Make sure card is responsive */
+@media (max-width: 600px) {
+  .transparent-card {
+    border-radius: 14px;
+  }
+  .subject-list {
+    max-height: 320px; /* on mobile allow a bit more height if needed */
+  }
+}
+ion-list{
+  background: transparent;
+  ion-item{
+      ion-label{
+    font-size: 1.3rem;
+    
+  }
+  ion-note{
+    font-size: 1.3rem;
+    color:#0052d4;
+  }
+  }
+
+}
+.pi{
+  margin-right: 12px;
+  font-size: 1.3rem;
+  color:#0052d4;
+}
+.mb-10{
+  margin-bottom: 10vh;
+}
+
+.no_subject{
+  color: #0000007a;
+    font-weight: 600;
+}
+.card_header_text{
+  font-size: 18px;
+    color: blue;
+    font-weight: 500;
+}

@@ -1,0 +1,51 @@
+<ion-header>
+  <div class="main_header_container">
+    <div>
+      <img src="../../../assets/icon/back.png" alt="" (click)="back()">
+    </div>
+    <div>
+      <span>यू० पी० बोर्ड</span>
+    </div>
+    <div></div>
+  </div>
+</ion-header>
+<ion-content>
+<ion-grid>
+  <ion-row class="card-row" *ngFor="let item of allYearPaper" (click)="openPDF()">
+
+    <ion-col size="12">
+      <ion-card class="custom-card">
+        <ion-card-header>
+          <ion-card-title>{{item?.year}}</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+         {{item?.name}}
+        </ion-card-content>
+      </ion-card>
+    </ion-col>
+
+    <!-- <ion-col size="4" size-md="4" size-sm="6" size-xs="12">
+      <ion-card class="custom-card">
+        <ion-card-header>
+          <ion-card-title>Card Title 2</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+          Some text about card two.
+        </ion-card-content>
+      </ion-card>
+    </ion-col>
+
+    <ion-col size="4" size-md="4" size-sm="6" size-xs="12">
+      <ion-card class="custom-card">
+        <ion-card-header>
+          <ion-card-title>Card Title 3</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+          Some text about card three.
+        </ion-card-content>
+      </ion-card>
+    </ion-col> -->
+
+  </ion-row>
+</ion-grid>
+</ion-content>

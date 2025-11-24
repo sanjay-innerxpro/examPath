@@ -1,0 +1,108 @@
+<!-- <div class="bg_image"> -->
+<ion-header class="ion-padding" style="padding-top: 6vh;">
+    <div class="header_icon_container">
+      <div>
+        <img src="../../assets/icon/user.png" alt="profile" routerLink="../../../profile">
+      </div>
+      <div>
+        <img src="../../assets/icon/bell.png" alt="profile" (click)="notificationModal()">
+      </div>
+    </div>
+    <div class="greeting-container">
+  <h1>Hello, Dheeraj!</h1>
+</div>
+</ion-header>
+
+<!-- Greeting Section -->
+
+
+
+<ion-content class="ion-no-padding ion-no-margin">
+      <ion-text>All board previous paper in one place</ion-text>
+<ion-grid>
+  <ion-row class="card-row">
+    <ion-col size="6">
+      <ion-card class="blue-card" (click)="boardSelect('upBoard')">
+        <ion-card-header>
+          <ion-card-title>यू० पी० बोर्ड</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+          सभी 10वीं विषयों के पिछले प्रश्नपत्र देखने के लिए क्लिक करें.
+        </ion-card-content>
+      </ion-card>
+    </ion-col>
+
+    <ion-col size="6">
+      <ion-card class="blue-card" (click)="boardSelect('cbscBoard')">
+        <ion-card-header>
+          <ion-card-title>CBSC Board</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+         Click to find all 10th class subject previous paper.
+        </ion-card-content>
+      </ion-card>
+    </ion-col>
+  </ion-row>
+  <ion-row>
+    <ion-col size="12">
+       <ion-card class="transparent-card">
+        <ion-card-header class="text_center">
+         <span class="card_header_text">Previous Paper</span>  
+        </ion-card-header>
+    <ion-card-content>
+      <!-- Scrollable list container -->
+      <div class="subject-list">
+        <ion-list *ngIf="selectedBoard != ''">
+          <ion-item button *ngFor="let s of (selectedBoard=='upBoard'? upboardSubject:subjects)" (click)="openPDF(s)">
+            <i class="pi pi-book"></i>
+            <ion-label> {{ s }}</ion-label>
+            <ion-note slot="end">➜</ion-note>
+          </ion-item>
+        </ion-list>
+        <div *ngIf="selectedBoard == ''" class="text_center">
+        <span class="no_subject" >
+        <i>  Please select board. <br>
+          (कृपया बोर्ड का चयन करें)
+          </i>
+        </span>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+    </ion-col>
+  </ion-row>
+
+   <ion-row class="mb-10">
+    <ion-col size="12">
+       <ion-card class="transparent-card">
+        <ion-card-header  class="text_center">
+         <span class="card_header_text">Syllabas</span>  
+        </ion-card-header>
+    <ion-card-content>
+      <!-- Scrollable list container -->
+      <div class="subject-list">
+        <ion-list *ngIf="selectedBoard != ''">
+          <ion-item button *ngFor="let s of (selectedBoard=='upBoard'? upboardSubject:subjects)" (click)="openPDF(s)">
+            <i class="pi pi-book"></i>
+            <ion-label> {{ s }}</ion-label>
+            <ion-note slot="end">➜</ion-note>
+          </ion-item>
+        </ion-list>
+        <div *ngIf="selectedBoard == ''" class="text_center">
+        <span class="no_subject" >
+        <i>  Please select board. <br>
+          (कृपया बोर्ड का चयन करें)
+          </i>
+        </span>
+        </div>
+      </div>
+    </ion-card-content>
+  </ion-card>
+    </ion-col>
+  </ion-row>
+</ion-grid>
+</ion-content>
+<div class="background_container">
+<img src="../../assets/background_img/background3.jpg" alt="">
+</div>
+ 

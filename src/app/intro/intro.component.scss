@@ -1,0 +1,39 @@
+.page-bg {
+     padding-top: 6vh;
+    --background:linear-gradient(135deg, #3bb2f6, #0052d4);
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 12px;
+}
+
+
+.subtitle {
+font-size: 17px;
+    color: #fff;
+    font-weight: 300;
+    padding: 0 24px;
+    line-height: 1.4;
+}
+
+
+
+}
+.next-btn {
+    position: absolute;
+    left: 43%;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: none;
+    background: #fff;
+    color: var(--ion-color-primary);
+    font-size: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    box-shadow: 0 8px 20px #ffffff87;
+    bottom: 5vh;
+}

@@ -1,0 +1,47 @@
+<ion-content fullscreen>
+  <div class="header_container">
+   <ion-text>All Latest Results</ion-text>
+    <input type="text" class="searchbox" [(ngModel)]="query" placeholder="Search here..." />
+   </div>
+  <div class="result-container">
+
+    <!-- Result Card -->
+    <div class="result-card">
+      <div class="result-header">
+        <h3>UP Board High School Result 2025</h3>
+        <span class="status pass">Declared</span>
+      </div>
+
+      <div class="result-info">
+        <div><i class="pi pi-calendar"></i> 25 April 2025</div>
+        <div><i class="pi pi-graduation-cap"></i> Class 10</div>
+        <div><i class="pi pi-bookmark"></i> UPMSP</div>
+      </div>
+
+      <button [class]="true?'view-btn':'desabled-view-btn'">View Result</button>
+    </div>
+
+    <!-- Result Card -->
+    <div class="result-card">
+      <div class="result-header">
+        <h3>CBSE Class 12 Result 2025</h3>
+        <span class="status pending">Pending</span>
+      </div>
+
+      <div class="result-info">
+        <div><i class="pi pi-calendar"></i> Expected: May 2025</div>
+        <div><i class="pi pi-graduation-cap"></i> Class 12</div>
+        <div><i class="pi pi-bookmark"></i> CBSE</div>
+      </div>
+
+      <button [class]="false?'view-btn':'disabled-view-btn'" >View Result</button>
+    </div>
+
+    <!-- More cards as needed -->
+
+  </div>
+
+</ion-content>
+<div class="background_container">
+  <img src="../../assets/background_img/background3.jpg" alt="" />
+</div>

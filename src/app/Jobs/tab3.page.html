@@ -1,0 +1,34 @@
+<ion-content>
+  <div class="header_container">
+   <ion-text>All Latest Gov Jobs</ion-text>
+     <input type="text" class="searchbox" [(ngModel)]="query" placeholder="Search here..." />
+   </div>
+  <div class="job-container">
+    <!-- Job Card -->
+    <div
+      class="job-card"
+      *ngFor="let item of jobList | searchPipe: query : ['titile'];let last = last"
+      [ngStyle]="{'margin-bottom': last?'10vh':'0vh'}"
+    >
+      <div class="job-title">{{item.titile}}</div>
+      <div class="job-post">{{item.post}}</div>
+
+      <div class="job-info">
+        <div>
+          <i class="pi pi-graduation-cap"></i> {{item.qualification}}
+        </div>
+        <div><i class="pi pi-user"></i> {{item.ageBand}}</div>
+        <div>
+          <i class="pi pi-calendar"></i>Last Date : {{item.lastDate}}
+        </div>
+      </div>
+
+      <button class="apply-btn" (click)="jobDetials(item)">See Details</button>
+    </div>
+
+    <!-- Add more cards similarly -->
+  </div>
+</ion-content>
+<div class="background_container">
+  <img src="../../assets/background_img/background3.jpg" alt="" />
+</div>

@@ -1,0 +1,43 @@
+<ion-header>
+  <div class="main_header_container">
+    <div>
+      <img src="../../../assets/icon/back.png" alt="" (click)="back()">
+    </div>
+    <div>
+      <span>Notifications</span>
+    </div>
+    <div></div>
+  </div>
+</ion-header>
+<ion-content>
+  <ion-list class="notif-list">
+<ion-item *ngFor="let n of notifications; let i = index"
+button
+(click)="openNotification(n, i)"
+[class.unread]="n.unread"
+lines="none">
+
+
+<i [class]="'pi '+n.icon + ' notif-icon'" class="" aria-hidden="true"></i>
+
+
+<ion-label class="ion-text-wrap">
+<h3 class="title">{{ n.title }}</h3>
+<p class="message">{{ n.message }}</p>
+</ion-label>
+
+
+<div slot="end" class="end-meta">
+<div class="time">{{ n.time }}</div>
+<ion-badge *ngIf="n.count && n.count > 0" class="count">{{ n.count }}</ion-badge>
+</div>
+
+
+</ion-item>
+
+
+<ion-item *ngIf="!notifications || notifications.length === 0" lines="none" class="empty">
+<ion-label class="ion-text-center">No notifications</ion-label>
+</ion-item>
+</ion-list>
+</ion-content>

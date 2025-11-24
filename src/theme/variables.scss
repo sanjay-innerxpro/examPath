@@ -1,0 +1,76 @@
+// For information on how to create your own theme, please refer to:
+// https://ionicframework.com/docs/theming/
+:root {
+  /* Primary Colors */
+  --ion-color-primary: #1e88e5;
+  --ion-color-primary-rgb: 30, 136, 229;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #1a79cc;
+  --ion-color-primary-tint: #3c9aed;
+
+  /* Secondary Colors */
+  --ion-color-secondary: #0d47a1;
+  --ion-color-secondary-rgb: 13, 71, 161;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #0b3e8e;
+  --ion-color-secondary-tint: #2a5bb1;
+
+  /* Accent (Tertiary) */
+  --ion-color-tertiary: #ffc107;
+  --ion-color-tertiary-rgb: 255, 193, 7;
+  --ion-color-tertiary-contrast: #1f1400;
+  --ion-color-tertiary-contrast-rgb: 31, 20, 0;
+  --ion-color-tertiary-shade: #e0aa06;
+  --ion-color-tertiary-tint: #ffca2a;
+
+  /* Success */
+  --ion-color-success: #4caf50;
+  --ion-color-success-rgb: 76, 175, 80;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #439a46;
+  --ion-color-success-tint: #62b765;
+
+  /* Warning */
+  --ion-color-warning: #ff9800;
+  --ion-color-warning-rgb: 255, 152, 0;
+  --ion-color-warning-contrast: #1f1400;
+  --ion-color-warning-contrast-rgb: 31, 20, 0;
+  --ion-color-warning-shade: #e08700;
+  --ion-color-warning-tint: #ffa21a;
+
+  /* Danger */
+  --ion-color-danger: #d32f2f;
+  --ion-color-danger-rgb: 211, 47, 47;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #bb2929;
+  --ion-color-danger-tint: #d74646;
+
+  /* Medium / Cool Gray */
+  --ion-color-medium: #4a5568;
+  --ion-color-medium-rgb: 74, 85, 104;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #414b5c;
+  --ion-color-medium-tint: #5c6677;
+
+  /* Light */
+  --ion-color-light: #f5f9ff;
+  --ion-color-light-rgb: 245, 249, 255;
+  --ion-color-light-contrast: #0d1b2a;
+  --ion-color-light-contrast-rgb: 13, 27, 42;
+  --ion-color-light-shade: #d8dbe0;
+  --ion-color-light-tint: #f6faff;
+
+  /* Background + Surface */
+  --app-background: #f5f9ff;
+  --app-surface: #ffffff;
+  --app-card: #ffffff;
+  --app-border: #e2e8f0;
+  --app-text: #0d1b2a;
+  --app-text-secondary: #4a5568;
+  --ion-font-family:'Roboto'
+}
